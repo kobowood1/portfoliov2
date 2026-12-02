@@ -303,3 +303,31 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .motion .rv.in { opacity: 1; transform: none; }
 
 .fig__box > img { width: 100%; }
+
+/* ---------- Honorable mentions ---------- */
+.mentions { display: grid; gap: clamp(28px, 4vw, 44px); }
+.mention {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(24px, 4vw, 56px);
+  padding-top: 28px; border-top: 1px solid var(--rule-strong); align-items: start;
+}
+.mention__media { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; background: var(--paper-2); border-radius: 14px; padding: clamp(14px, 2vw, 22px); }
+.mention__media figure { margin: 0; }
+.mention__media img { width: 100%; border-radius: 10px; border: 1px solid var(--rule); background: #fff; }
+.mention__media figcaption { margin-top: 8px; font-size: 12px; color: var(--ink-3); }
+.mention__tag { display: inline-block; padding: 3px 12px; border: 1px solid var(--rule-strong); border-radius: 99px; font-size: 13px; color: var(--ink-2); }
+.mention h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.02; letter-spacing: -.015em; margin: 16px 0 14px; }
+.mention h3 em { color: var(--accent); }
+.mention p.lead { margin: 0; font-size: 16.5px; color: var(--ink-2); max-width: 54ch; }
+.mention h4 { margin: 24px 0 8px; font-size: 13px; font-weight: 500; color: var(--ink-3); }
+.mention ul.roles { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 15.5px; }
+.mention ul.roles li::before { content: '—'; color: var(--accent); margin-right: 10px; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { padding: 5px 12px; border-radius: 99px; background: var(--card); border: 1px solid var(--rule); font-size: 13.5px; color: var(--ink-2); }
+.demo {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; padding: 12px 20px; min-height: 44px;
+  border-radius: 99px; background: var(--ink); color: var(--paper); text-decoration: none; font-size: 14.5px; font-weight: 500;
+  transition: background .2s;
+}
+.demo:hover { background: var(--accent); color: #fff; }
+.demo svg { width: 16px; height: 16px; }
+@media (max-width: 860px) { .mention { grid-template-columns: minmax(0, 1fr); } }
