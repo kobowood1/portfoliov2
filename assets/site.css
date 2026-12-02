@@ -325,6 +325,10 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 }
 .demo:hover { background: var(--accent); color: #fff; }
 .demo svg { width: 16px; height: 16px; }
+.try { margin-top: 36px; padding: 24px 28px; border-radius: 18px; background: var(--paper-2); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px; }
+.try p { margin: 0; max-width: 52ch; font-size: 16px; line-height: 1.55; color: var(--ink-2); }
+.try p strong { color: var(--ink); font-weight: 600; }
+.try .demo { margin-top: 0; flex-shrink: 0; }
 @media (max-width: 860px) { .mention { grid-template-columns: minmax(0, 1fr); } }
 .mention__media--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .mention__media--wide .span { grid-column: 1 / -1; }
