@@ -326,9 +326,7 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .demo:hover { background: var(--accent); color: #fff; }
 .demo svg { width: 16px; height: 16px; }
 @media (max-width: 860px) { .mention { grid-template-columns: minmax(0, 1fr); } }
-.mention__panel { display: block; background: var(--ink); color: var(--paper); padding: clamp(24px, 3vw, 36px); }
-.mention__panel-k { margin: 0 0 18px; font-size: 13px; color: #B9B6AE; }
-.mention__panel ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(245,243,238,.2); }
-.mention__panel li { display: flex; gap: 16px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid rgba(245,243,238,.2); font-family: var(--serif); font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; }
-.mention__panel li span { font-family: var(--sans); font-size: 12px; color: #9FA8FF; }
-.mention__panel-n { margin: 18px 0 0; font-size: 13px; color: #B9B6AE; }
+.mention__media--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mention__media--wide .span { grid-column: 1 / -1; }
+.mention__media--wide img { background: #1F2331; }
+.mention__media--wide figure:not(.span) img { aspect-ratio: 3 / 2; object-fit: contain; }
