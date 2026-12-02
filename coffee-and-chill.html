@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -105,8 +105,12 @@
             <p class="flow-label">Leaderboard</p>
             <ol class="flow"><li><span>Leaderboard tab</span></li><li><span>Scroll course sections</span></li><li class="key"><span>Open a section</span></li></ol>
             <figure class="fig">
-              <div class="fig__box"><img src="assets/img/coffee/sketches.webp" alt="Four hand-drawn paper sketches of the home, chat, leaderboard and menu screens" loading="lazy"></div>
-              <figcaption><b>Paper sketches, iteration 1.</b> Home (last order, favourite, full menu), chat, a sectioned leaderboard and an alternative open-menu home.</figcaption>
+              <div class="fig__box fig__box--pad"><div class="phones" style="--n:3">
+                <div><img src="assets/img/coffee/final-order.webp" alt="Order submitted confirmation screen" loading="lazy"><p>Order · submitted</p></div>
+                <div><img src="assets/img/coffee/final-chat.webp" alt="Chat conversation with an online learner" loading="lazy"><p>Chat · conversation</p></div>
+                <div><img src="assets/img/coffee/final-leader.webp" alt="Leaderboard with course sections and ranked learners" loading="lazy"><p>Leaderboard · section</p></div>
+              </div></div>
+              <figcaption><b>Where each flow lands, in the final design.</b> The flows started as <a href="assets/img/coffee/sketches.webp">paper sketches</a> and went through two rounds of wireframes, shown in the next chapter.</figcaption>
             </figure>
           </section>
 
@@ -191,6 +195,6 @@
     </div>
   </main>
 </div>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v=3" defer></script>
 </body>
 </html>
