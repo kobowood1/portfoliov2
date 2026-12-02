@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerene — Kofi Wood</title>
+<meta name="description" content="Case study: Cerene, an AI emotional-wellness app for international students, built in Flutter and tested against a non-AI version in an 8-day pilot.">
+<meta name="theme-color" content="#F5F3EE">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="side" aria-label="Case study contents">
+    <div>
+      <a class="side__name" href="index.html">Kofi Wood</a>
+      <p class="side__role">Case study 01 of 03</p>
+    </div>
+    <nav aria-label="Chapters">
+      <ul class="index" data-spy>
+        <li><a href="#problem"><span>01</span>Problem</a></li>
+        <li><a href="#research"><span>02</span>Research</a></li>
+        <li><a href="#flow"><span>03</span>Flow</a></li>
+        <li><a href="#design"><span>04</span>Design</a></li>
+        <li><a href="#pilot"><span>05</span>Pilot study</a></li>
+        <li><a href="#next"><span>06</span>What's next</a></li>
+      </ul>
+    </nav>
+    <div class="side__foot">
+      <a href="index.html#work">← All work</a>
+      <a href="bike-tempe.html">Next: Bike Tempe</a>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="col">
+      <header class="cs-top">
+        <p class="crumbs"><a href="index.html">Work</a><span aria-hidden="true">/</span><span>Cerene</span></p>
+        <p class="kicker"><i aria-hidden="true"></i>Cerene · Mobile app · Spring 2024</p>
+        <h1>Five of six students on the AI version said it helped them manage stress. <em>None disagreed.</em></h1>
+        <p class="dek">Cerene is an emotional-wellness companion for international students. I led it from research to a Google Play release in 42 days, then ran an 8-day pilot comparing it with an identical app that had no AI.</p>
+
+        <div class="glance">
+          <dl>
+            <dt>My role</dt><dd>Project lead, product designer and developer; co-lead investigator</dd>
+            <dt>Team</dt><dd>Kofi Wood, Austin Silva (co-lead investigator; research and interviews)</dd>
+            <dt>Context</dt><dd>HSE 542 semester project, Arizona State University</dd>
+            <dt>Methods</dt><dd>Literature review · baseline survey (18) · interviews · two-group pilot (12)</dd>
+            <dt>Stack</dt><dd>Figma · Flutter · Firebase · GPT-4 Turbo</dd>
+          </dl>
+          <div class="result">
+            <h2>The result</h2>
+            <ul>
+              <li><b>5/6</b><span>AI users agreed it helped them manage stress, vs 3 of 6 on the video version</span></li>
+              <li><b>4/6</b><span>AI users would definitely keep using it; none said no</span></li>
+              <li><b>4 of 5</b><span>measures favoured the AI version in a pilot built to size a larger study</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="cover cover--phones" style="--n:4">
+          <img src="assets/img/cerene/welcome.webp" alt="Cerene welcome screen" width="672" height="1156">
+          <img src="assets/img/cerene/home.webp" alt="Mood check-in with Happy, Sad, Stressed and Anxious tiles" width="555" height="940">
+          <img src="assets/img/cerene/chat.webp" alt="AI chat acknowledging a stressed student" width="524" height="943">
+          <img src="assets/img/cerene/history.webp" alt="History of past check-ins by mood" width="601" height="973">
+        </div>
+      </header>
+
+      <div class="article" style="grid-template-columns:minmax(0,1fr)">
+        <div>
+          <section class="chapter" id="problem">
+            <p class="chapter__n">01 — Problem</p>
+            <h2>Stress arrives with the student visa.</h2>
+            <div class="prose">
+              <p>International students take on a new country, new academic norms and a new support network at once. In a study of 900 international students at US colleges, <strong>41% reported substantial stress in their first year</strong> (Russell et al., 2010), with the transitions of college life a primary driver (Bennion et al., 2018). Separate work on daily well-being found that a quality conversation can raise happiness and lower stress by the end of the day (Hall et al., 2023).</p>
+            </div>
+            <div class="aside"><b>Hypothesis</b><p>An AI-powered wellness app that offers interactive, natural-language conversation improves emotional wellness more than passive content does.</p></div>
+          </section>
+
+          <section class="chapter" id="research">
+            <p class="chapter__n">02 — Research</p>
+            <h2>A baseline before a single screen.</h2>
+            <div class="prose">
+              <p>We surveyed ASU students across disciplines to capture their emotional state and the support around them: happiness, stress, anxiety and excitement on Likert scales, study-life balance, access to and use of support resources, stress-management habits and wellness-app use. I ran user interviews alongside it with Austin Silva.</p>
+            </div>
+            <div class="nums" style="--n:4">
+              <div><b>18</b><span>survey respondents</span></div>
+              <div><b>9</b><span>countries represented</span></div>
+              <div><b>83%</b><span>first-year graduate students, mostly aged 23–26</span></div>
+              <div><b class="accent">50%</b><span>had access to emotional-support resources, and fewer used them</span></div>
+            </div>
+            <div class="prose"><p><strong>What it told us:</strong> stress and anxiety were common, balance was hard, and support was under-used. The gap wasn't only access but the effort it takes to reach out, so a low-friction, always-available conversation was worth testing.</p></div>
+            <figure class="fig">
+              <div class="two"><img src="assets/img/cerene/baseline-year.webp" alt="Bar chart: 15 of 18 respondents were first-year graduate students" loading="lazy"><img src="assets/img/cerene/baseline-demo.webp" alt="Pie charts of respondent age range and gender" loading="lazy"></div>
+              <figcaption><b>Baseline survey.</b> Academic year, age and gender of the 18 respondents.</figcaption>
+            </figure>
+          </section>
+
+          <section class="chapter" id="flow">
+            <p class="chapter__n">03 — Flow</p>
+            <h2>One tap to say how you feel, then talk.</h2>
+            <div class="prose"><p>The flow had to work on a bad day, so it asks for almost nothing. Every check-in is logged, so a student can look back at patterns over a week.</p></div>
+            <ol class="flow" aria-label="Core flow">
+              <li><span>Open app</span></li><li><span>Personalised greeting</span></li><li class="key"><span>How are you feeling?</span></li><li><span>Happy · Sad · Stressed · Anxious</span></li><li><span>Support session</span></li><li><span>Logged to history</span></li>
+            </ol>
+            <p class="flow-label">Support session — AI version: a natural-language chat that opens by acknowledging the mood chosen. Control version: mood-matched videos. Everything else is identical.</p>
+          </section>
+
+          <section class="chapter" id="design">
+            <p class="chapter__n">04 — Design</p>
+            <h2>Two apps, one difference.</h2>
+            <div class="prose"><p>To make the comparison fair, I designed and built two versions that share every screen except the support session. Each mood has its own colour on the check-in tile and again in the history log, so a week reads at a glance.</p></div>
+            <figure class="fig">
+              <div class="fig__box fig__box--pad"><div class="phones" style="--n:4">
+                <div><img src="assets/img/cerene/home.webp" alt="Mood check-in" loading="lazy"><p>Check-in</p></div>
+                <div><img src="assets/img/cerene/chat.webp" alt="AI chat" loading="lazy"><p>AI version · chat</p></div>
+                <div><img src="assets/img/cerene/video-version.webp" alt="Control version showing calming videos for anxiety" loading="lazy"><p>Control · videos</p></div>
+                <div><img src="assets/img/cerene/history.webp" alt="History" loading="lazy"><p>History</p></div>
+              </div></div>
+              <figcaption><b>Same app, one variable.</b> The control group's support session is a set of mood-matched videos instead of the chat.</figcaption>
+            </figure>
+          </section>
+
+          <section class="chapter" id="pilot">
+            <p class="chapter__n">05 — Pilot study</p>
+            <h2>Eight days, twelve students, read honestly.</h2>
+            <div class="prose"><p>Twelve international students used Cerene daily for eight days, six on each version. Most were in their first year of graduate study, from several countries and fields. A post-study survey measured benefit, stress management, mood change, experience and intent to keep using the app.</p></div>
+            <div class="tbl-wrap">
+              <table class="tbl">
+                <thead><tr><th>Post-study measure</th><th class="r">AI chat (n=6)</th><th class="r">Video (n=6)</th></tr></thead>
+                <tbody>
+                  <tr><td>"Cerene helped me manage my stress better"</td><td class="r hot">5 agree · 0 disagree</td><td class="r">3 agree · 2 disagree</td></tr>
+                  <tr><td>Noticed an improvement in mood or stress</td><td class="r">5 of 6</td><td class="r">4 of 6</td></tr>
+                  <tr><td>Rated the experience Good or Excellent</td><td class="r">6 of 6</td><td class="r">5 of 6</td></tr>
+                  <tr><td>Would definitely keep using it</td><td class="r hot">4 of 6 · 0 no</td><td class="r">3 of 6 · 1 no</td></tr>
+                  <tr><td>Named the support feature most helpful</td><td class="r">5 of 6 · chat</td><td class="r">5 of 6 · videos</td></tr>
+                </tbody>
+                <caption>Raw counts from the two post-study response sheets, April 2024.</caption>
+              </table>
+            </div>
+            <div class="prose" style="margin-top:28px"><p><strong>What it shows:</strong> the AI group scored higher on experience, perceived benefit, stress management and helpfulness of the support feature. Self-reported mood change was similar: five AI users and four video users noticed an improvement, and one video user reported a significant one. With six people per group these differences are directional, not statistically significant, which is what a pilot is for: it justified a larger study and showed what to measure in it.</p></div>
+            <div class="aside"><b>Ethics &amp; privacy</b><p>Participants signed consent forms, surveys were anonymised, and the app shipped with a privacy policy, terms and a data-usage policy.</p></div>
+          </section>
+
+          <section class="chapter" id="next">
+            <p class="chapter__n">06 — What's next</p>
+            <h2>Scale the study, not the claim.</h2>
+            <div class="defs">
+              <div><h3>Measure change</h3><p>A validated stress scale before and after with the same participants, instead of post-only self-report.</p></div>
+              <div><h3>Power the sample</h3><p>Groups sized for a real effect, balanced by gender and year of study, over more than eight days.</p></div>
+              <div><h3>Tighten instruments</h3><p>Single-choice rating inputs, and a check that each group saw only its own version.</p></div>
+              <div><h3>Design the safety path</h3><p>Escalation to campus counselling and crisis lines as an explicit, tested part of the conversation design.</p></div>
+            </div>
+          </section>
+
+          <a class="next" href="bike-tempe.html"><small>Next case study</small><span>Bike Tempe →</span></a>
+          <footer class="foot" style="margin-top:0"><span>© 2026 Kofi Wood</span><a href="mailto:kobowood1@gmail.com">kobowood1@gmail.com</a></footer>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

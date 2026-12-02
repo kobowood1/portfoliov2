@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bike Tempe — Kofi Wood</title>
+<meta name="description" content="Case study: a research-led redesign of the Tempe Bicycle Action Group website — heuristic evaluation, survey, personas, WCAG 2.1 AA audit, usability testing and a hi-fi prototype.">
+<meta name="theme-color" content="#F5F3EE">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="side" aria-label="Case study contents">
+    <div>
+      <a class="side__name" href="index.html">Kofi Wood</a>
+      <p class="side__role">Case study 02 of 03</p>
+    </div>
+    <nav aria-label="Chapters">
+      <ul class="index" data-spy>
+        <li><a href="#problem"><span>01</span>Problem</a></li>
+        <li><a href="#research"><span>02</span>Research</a></li>
+        <li><a href="#testing"><span>03</span>Usability test</a></li>
+        <li><a href="#wireframes"><span>04</span>Wireframes &amp; flows</a></li>
+        <li><a href="#design"><span>05</span>Final design</a></li>
+        <li><a href="#next"><span>06</span>What's next</a></li>
+      </ul>
+    </nav>
+    <div class="side__foot">
+      <a href="index.html#work">← All work</a>
+      <a href="coffee-and-chill.html">Next: Coffee &amp; Chill</a>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="col">
+      <header class="cs-top">
+        <p class="crumbs"><a href="index.html">Work</a><span aria-hidden="true">/</span><span>Bike Tempe</span></p>
+        <p class="kicker"><i aria-hidden="true"></i>Bike Tempe · Website · Fall 2024</p>
+        <h1>Only one in five could tell they'd signed up for an event. <em>Now every sign-up and donation ends in a confirmation.</em></h1>
+        <p class="dek">A research-led redesign of the Tempe Bicycle Action Group's website: four research methods, a timed usability test, seven prioritised fixes and a clickable hi-fi prototype.</p>
+
+        <div class="glance">
+          <dl>
+            <dt>My role</dt><dd>Sole UX researcher and designer: planned and ran every study, synthesised findings, designed and prototyped</dd>
+            <dt>Context</dt><dd>GIT 542 Usability / UX, Arizona State University. An independent redesign of biketempe.org, not commissioned by the organisation</dd>
+            <dt>Methods</dt><dd>Heuristic evaluation · survey · personas · WCAG 2.1 AA audit · moderated think-aloud test (5)</dd>
+            <dt>Timeline</dt><dd>September – December 2024</dd>
+            <dt>Tools</dt><dd>Figma · Google Forms · Google Sheets</dd>
+          </dl>
+          <div class="result">
+            <h2>What the research found</h2>
+            <ul>
+              <li><b>67.5%</b><span>average task success across nine tasks on the live site</span></li>
+              <li><b>1 in 5</b><span>could confirm their event sign-up had worked</span></li>
+              <li><b>7</b><span>high-severity WCAG 2.1 AA issues across 15 pages</span></li>
+            </ul>
+          </div>
+        </div>
+        <figure class="cover"><img src="assets/img/tbag/new-home.webp" alt="Redesigned Bike Tempe homepage with Sign Up and Donate buttons beside a photo of young cyclists" width="800" height="500"></figure>
+      </header>
+
+      <div class="article" style="grid-template-columns:minmax(0,1fr)">
+        <div>
+          <section class="chapter" id="problem">
+            <p class="chapter__n">01 — Problem</p>
+            <h2>The things people came to do were the hardest to find.</h2>
+            <div class="prose"><p>Bike Tempe's site is the hub for a community cycling nonprofit: events, advocacy resources, donations and a newsletter. Each page had grown its own layout, events lived inside an embedded calendar, and donating came down to two payment logos sharing a page with merchandise. Before changing anything, I set out to measure where the experience broke, how badly, and for whom.</p></div>
+            <figure class="fig">
+              <div class="two"><div><p>Before · events</p><img src="assets/img/tbag/old-events.webp" alt="Original events page: an embedded monthly Google calendar" loading="lazy"></div><div><p>Before · donate</p><img src="assets/img/tbag/old-donate.webp" alt="Original donate page with PayPal and Venmo logos above merchandise" loading="lazy"></div></div>
+              <figcaption><b>The original site, 2024.</b></figcaption>
+            </figure>
+          </section>
+
+          <section class="chapter" id="research">
+            <p class="chapter__n">02 — Research</p>
+            <h2>Four lenses on the same site.</h2>
+            <div class="defs">
+              <div><h3>Heuristic evaluation</h3><p>Ten pages against Nielsen's 10 heuristics on Rubin's four-point severity scale: 15 issues, 7 rated severe or unusable. Worst: forms gave no feedback on an invalid email.</p></div>
+              <div><h3>Survey</h3><p>21 questions on goals, expectations and frustrations. Every respondent visits to find events and ride schedules and rated advocacy information "extremely important"; half rated their satisfaction with the design 2 out of 5; three in four were neutral about recommending the site.</p></div>
+              <div><h3>Personas</h3><p>Emily, a student who commutes by bike to ASU; Harold, an advocate who wants policy updates and clear volunteer roles; Charles, a casual cyclist looking for group rides and cyclist discounts.</p></div>
+              <div><h3>Accessibility audit</h3><p>15 pages against WCAG 2.1 Level AA: 15 issues, 7 high severity, including missing alt text, insufficient contrast, unlabelled form controls, inconsistent navigation and links opening new windows without warning.</p></div>
+            </div>
+          </section>
+
+          <section class="chapter" id="testing">
+            <p class="chapter__n">03 — Usability test</p>
+            <h2>Five people, nine tasks, one stopwatch.</h2>
+            <div class="prose"><p>From five user stories I wrote four scenarios (sign up for an event, donate, find cycling resources, join the community) with a script, consent form, pre- and post-test questionnaires and an observation sheet. Five participants, from first-time visitors to seasoned advocates, thought aloud on the live site between 24 October and 4 November 2024.</p></div>
+            <div class="tbl-wrap">
+              <table class="tbl">
+                <thead><tr><th>Task</th><th class="r">Success</th><th class="r">Avg. time</th></tr></thead>
+                <tbody>
+                  <tr><td>Sign up for an event</td><td class="r"><span class="bar-cell"><i style="width:60px"></i>5/5</span></td><td class="r hot">73 s</td></tr>
+                  <tr><td>Verify the sign-up went through</td><td class="r hot"><span class="bar-cell"><i class="lo" style="width:12px"></i>1/5</span></td><td class="r">35 s</td></tr>
+                  <tr><td>Find event details</td><td class="r"><span class="bar-cell"><i style="width:60px"></i>5/5</span></td><td class="r">26 s</td></tr>
+                  <tr><td>Navigate to donations</td><td class="r"><span class="bar-cell"><i style="width:36px"></i>3/5</span></td><td class="r">59 s</td></tr>
+                  <tr><td>Confirm a donation</td><td class="r"><span class="bar-cell"><i style="width:36px"></i>3/5</span></td><td class="r">42 s</td></tr>
+                  <tr><td>Find donation history</td><td class="r hot"><span class="bar-cell"><i class="lo" style="width:2px"></i>0/5</span></td><td class="r">—</td></tr>
+                  <tr><td>Find cycling resources</td><td class="r"><span class="bar-cell"><i style="width:36px"></i>3/5</span></td><td class="r">31 s</td></tr>
+                  <tr><td>Find safety tips</td><td class="r"><span class="bar-cell"><i style="width:36px"></i>3/5</span></td><td class="r">43 s</td></tr>
+                  <tr><td>Sign up for the newsletter</td><td class="r"><span class="bar-cell"><i style="width:48px"></i>4/5</span></td><td class="r">36 s</td></tr>
+                </tbody>
+                <caption>Average success 67.5%. Two of five participants declined the donation task over payment-security concerns.</caption>
+              </table>
+            </div>
+            <blockquote class="pull"><p>"I am not sure if my event sign-up went through. There is no clear confirmation message."</p><cite>Observation · confirmation task</cite></blockquote>
+            <div class="prose"><p><strong>The pattern:</strong> people could eventually do what they came for, but slowly and without knowing whether it had worked. The biggest problems weren't missing features but missing <strong>feedback and wayfinding</strong>.</p></div>
+          </section>
+
+          <section class="chapter" id="wireframes">
+            <p class="chapter__n">04 — Wireframes &amp; flows</p>
+            <h2>Fix the structure before the paint.</h2>
+            <div class="prose"><p>I ranked every issue by severity and frequency, then worked the fixes out in grayscale mid-fidelity wireframes for the home, events, donate, donation-flow, confirmation and resources pages, so the layout could be judged without colour or imagery.</p></div>
+            <figure class="fig">
+              <div class="fig__box"><img src="assets/img/tbag/midfi-wireframes.webp" alt="Grayscale mid-fidelity wireframes in Figma" loading="lazy"></div>
+              <figcaption><b>Mid-fidelity wireframes in Figma.</b> Each page is mapped back to the issue it addresses.</figcaption>
+            </figure>
+            <p class="flow-label">Event registration</p>
+            <ol class="flow"><li><span>Events page</span></li><li><span>Register on any card</span></li><li><span>Email + phone</span></li><li class="key"><span>"You're all set"</span></li></ol>
+            <p class="flow-label">Donation</p>
+            <ol class="flow"><li><span>Donate in main nav</span></li><li><span>One-time or monthly</span></li><li><span>Preset or custom amount</span></li><li><span>Card details</span></li><li class="key"><span>"Donation successful"</span></li></ol>
+          </section>
+
+          <section class="chapter" id="design">
+            <p class="chapter__n">05 — Final design</p>
+            <h2>Seven fixes, ranked and prototyped.</h2>
+            <figure class="fig">
+              <div class="compare">
+                <img src="assets/img/tbag/old-events.webp" alt="Before: embedded events calendar">
+                <img class="after" src="assets/img/tbag/new-events-list.webp" alt="After: event cards each with a Register button">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="lbl lbl--b" aria-hidden="true">Before</span><span class="lbl lbl--a" aria-hidden="true">After</span>
+                <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the events page before and after">
+              </div>
+              <figcaption><b>Events, before and after.</b> Drag to compare. A calendar grid became cards with date, time, organiser and a Register button on each.</figcaption>
+            </figure>
+            <div class="defs">
+              <div><h3>Event sign-up <span class="tag tag--hi">High</span></h3><p>Event cards with a Register button on every one, replacing the embedded calendar.</p></div>
+              <div><h3>Confirmation <span class="tag tag--hi">High</span></h3><p>A confirmation pop-up after registering, with details sent by email.</p></div>
+              <div><h3>Donations <span class="tag tag--hi">High</span></h3><p>Donate in the main navigation, one-time or monthly giving, preset amounts and a "Donation successful" message.</p></div>
+              <div><h3>Calls to action <span class="tag tag--hi">High</span></h3><p>One consistent, high-contrast button style for every primary action.</p></div>
+              <div><h3>Wayfinding <span class="tag tag--hi">High</span></h3><p>An underline marks the active section. Breadcrumbs, proposed in the heuristic review, stay a candidate for deep pages.</p></div>
+              <div><h3>Resources <span class="tag">Medium</span></h3><p>Grouped into City &amp; Transportation, Advocacy &amp; Public Engagement, and Issue Reporting &amp; Maintenance.</p></div>
+              <div><h3>Newsletter <span class="tag">Medium</span></h3><p>A visible sign-up on the homepage and footer, with a line on why to subscribe.</p></div>
+            </div>
+            <figure class="fig">
+              <div class="two"><div><p>Registration</p><img src="assets/img/tbag/new-register-modal.webp" alt="Event sign-up modal asking for email and phone" loading="lazy"></div><div><p>Confirmation</p><img src="assets/img/tbag/new-register-confirm.webp" alt="Confirmation pop-up: You're all set" loading="lazy"></div></div>
+            </figure>
+            <figure class="fig">
+              <div class="compare">
+                <img src="assets/img/tbag/old-donate.webp" alt="Before: payment logos and merchandise">
+                <img class="after" src="assets/img/tbag/new-donate-form.webp" alt="After: one-time or monthly giving with preset amounts">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="lbl lbl--b" aria-hidden="true">Before</span><span class="lbl lbl--a" aria-hidden="true">After</span>
+                <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the donate page before and after">
+              </div>
+              <figcaption><b>Donate, before and after.</b> Two payment logos became a guided gift with one-time or monthly options and preset amounts.</figcaption>
+            </figure>
+          </section>
+
+          <section class="chapter" id="next">
+            <p class="chapter__n">06 — What's next</p>
+            <h2>Hold my design to my own audit.</h2>
+            <div class="defs">
+              <div><h3>Fix contrast</h3><p>White body text on the salmon background (#CE7C6E) measures 3.1:1, below the 4.5:1 WCAG AA needs for normal text. Headlines pass; the paragraph copy needs a darker background.</p></div>
+              <div><h3>Re-run the nine tasks</h3><p>Test the prototype with new participants against this baseline, especially sign-up time and confirmation.</p></div>
+              <div><h3>Earn donor trust</h3><p>Two of five people declined to donate over security worries. Test trust signals such as 501(c)(3) status, processor badges and receipts.</p></div>
+              <div><h3>Deep-page wayfinding</h3><p>Check whether the active-nav underline is enough on deep pages, or whether breadcrumbs are still needed.</p></div>
+            </div>
+          </section>
+
+          <a class="next" href="coffee-and-chill.html"><small>Next case study</small><span>Coffee &amp; Chill →</span></a>
+          <footer class="foot" style="margin-top:0"><span>© 2026 Kofi Wood</span><a href="mailto:kobowood1@gmail.com">kobowood1@gmail.com</a></footer>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

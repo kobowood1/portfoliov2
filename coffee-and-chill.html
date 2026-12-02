@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffee &amp; Chill — Kofi Wood</title>
+<meta name="description" content="Case study: Coffee & Chill, a café app for an online school's learners — interviews, affinity mapping, prioritisation, sketches, usability testing and iteration to hi-fi.">
+<meta name="theme-color" content="#F5F3EE">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="side" aria-label="Case study contents">
+    <div>
+      <a class="side__name" href="index.html">Kofi Wood</a>
+      <p class="side__role">Case study 03 of 03</p>
+    </div>
+    <nav aria-label="Chapters">
+      <ul class="index" data-spy>
+        <li><a href="#research"><span>01</span>Research</a></li>
+        <li><a href="#prioritise"><span>02</span>Prioritisation</a></li>
+        <li><a href="#flows"><span>03</span>Flows &amp; sketches</a></li>
+        <li><a href="#test"><span>04</span>Test &amp; iterate</a></li>
+        <li><a href="#critique"><span>05</span>Self-critique</a></li>
+        <li><a href="#final"><span>06</span>Final design</a></li>
+        <li><a href="#next"><span>07</span>What's next</a></li>
+      </ul>
+    </nav>
+    <div class="side__foot">
+      <a href="index.html#work">← All work</a>
+      <a href="cerene.html">Back to: Cerene</a>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="col">
+      <header class="cs-top">
+        <p class="crumbs"><a href="index.html">Work</a><span aria-hidden="true">/</span><span>Coffee &amp; Chill</span></p>
+        <p class="kicker"><i aria-hidden="true"></i>Coffee &amp; Chill · Mobile app · Design sprint</p>
+        <h1>People love cafés for the company as much as the coffee. <em>So the app had to carry both.</em></h1>
+        <p class="dek">A café app for an online school's learners: order a drink, chat with classmates, and see how your cohort is progressing. Eleven ideas became four features, then went through sketches, a usability test, two wireframe iterations and a self-critique before the final design.</p>
+        <div class="glance">
+          <dl>
+            <dt>My role</dt><dd>Sole designer and researcher: interviews, synthesis, prioritisation, sketches, prototypes, testing and iteration</dd>
+            <dt>Context</dt><dd>"Udacity Cafe" design sprint in Udacity's UX design programme. The brief: an education company offering a café experience to its students</dd>
+            <dt>Methods</dt><dd>Interviews (3) · affinity mapping · value × complexity · think-aloud usability test</dd>
+            <dt>Tools</dt><dd>Miro · pen &amp; paper · Figma</dd>
+          </dl>
+          <div class="result">
+            <h2>At a glance</h2>
+            <ul>
+              <li><b>11 → 4</b><span>feature ideas narrowed by value and complexity</span></li>
+              <li><b>3 of 5</b><span>test checkpoints passed on the first prototype; the two failures shaped the next iterations</span></li>
+              <li><b>2</b><span>rounds of wireframes, then a self-critique before the final hi-fi</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="cover cover--phones" style="--n:4">
+          <img src="assets/img/coffee/final-item.webp" alt="Product detail screen" width="375" height="812">
+          <img src="assets/img/coffee/final-basket.webp" alt="Basket screen" width="375" height="812">
+          <img src="assets/img/coffee/final-chat.webp" alt="Messages screen" width="375" height="812">
+          <img src="assets/img/coffee/final-leader.webp" alt="Leaderboard screen" width="375" height="812">
+        </div>
+      </header>
+
+      <div class="article" style="grid-template-columns:minmax(0,1fr)">
+        <div>
+          <section class="chapter" id="research">
+            <p class="chapter__n">01 — Research</p>
+            <h2>What people love about cafés isn't the coffee.</h2>
+            <div class="prose"><p>I interviewed three coffee drinkers about their routines, their last café visit, how they order, and the food and drink apps they already use. Every observation went on its own sticky note, then into themes in Miro: morning routine, the café experience, ordering at the counter, loyalty programmes, food-ordering apps and pain points.</p></div>
+            <div class="defs">
+              <div><h3>Ordering should be quick</h3><p>One participant loved any ordering experience that was quick and easy; another wanted a simpler, faster way to pay, ideally by phone.</p></div>
+              <div><h3>Menus sell with pictures</h3><p>The menus people remembered had icons, prices and descriptions, on the wall and on paper.</p></div>
+              <div><h3>The atmosphere is the point</h3><p>The vibe and the people kept coming up: a personal barista, being recognised as a regular, a good outdoor space.</p></div>
+              <div><h3>Loyalty didn't land</h3><p>None of the three belonged to a coffee loyalty programme.</p></div>
+              <div><h3>Pain points</h3><p>Card-acceptance problems at different shops, and crowded cafés.</p></div>
+            </div>
+          </section>
+
+          <section class="chapter" id="prioritise">
+            <p class="chapter__n">02 — Prioritisation</p>
+            <h2>Eleven ideas in, four features out.</h2>
+            <div class="prose"><p>I plotted eleven feature ideas on a value × complexity grid, from a pastry menu to remembering your last order. Four made the cut:</p></div>
+            <div class="defs">
+              <div><h3>Picture menu</h3><p>A recurring theme in every interview, and simple to build.</p></div>
+              <div><h3>Fast ordering</h3><p>The thing interviewees valued most in the apps they already used.</p></div>
+              <div><h3>Learning leaderboard</h3><p>Learners ranked by course progress, as motivation. This came from my earlier research for the brief, not these interviews, so I treated it as an assumption to test.</p></div>
+              <div><h3>Learner chat</h3><p>The café's social atmosphere inside the app: classmates talking while they wait for a drink.</p></div>
+            </div>
+          </section>
+
+          <section class="chapter" id="flows">
+            <p class="chapter__n">03 — Flows &amp; sketches</p>
+            <h2>Three paths from one home screen.</h2>
+            <p class="flow-label">Order</p>
+            <ol class="flow"><li><span>Start app</span></li><li><span>Home / menu</span></li><li><span>Drink details</span></li><li><span>Quantity</span></li><li><span>Confirm &amp; pay</span></li><li class="key"><span>Order submitted</span></li></ol>
+            <p class="flow-label">Chat</p>
+            <ol class="flow"><li><span>Chat tab</span></li><li><span>Pick an online learner</span></li><li class="key"><span>Conversation</span></li></ol>
+            <p class="flow-label">Leaderboard</p>
+            <ol class="flow"><li><span>Leaderboard tab</span></li><li><span>Scroll course sections</span></li><li class="key"><span>Open a section</span></li></ol>
+            <figure class="fig">
+              <div class="fig__box"><img src="assets/img/coffee/sketches.webp" alt="Four hand-drawn paper sketches of the home, chat, leaderboard and menu screens" loading="lazy"></div>
+              <figcaption><b>Paper sketches, iteration 1.</b> Home (last order, favourite, full menu), chat, a sectioned leaderboard and an alternative open-menu home.</figcaption>
+            </figure>
+          </section>
+
+          <section class="chapter" id="test">
+            <p class="chapter__n">04 — Test &amp; iterate</p>
+            <h2>Too low-fi to read is a finding too.</h2>
+            <div class="prose"><p>I turned the sketches into an ultra-low-fidelity Figma prototype and ran a moderated think-aloud session with one participant: an opening interview about coffee habits, then five checkpoints.</p></div>
+            <div class="tbl-wrap">
+              <table class="tbl">
+                <thead><tr><th>Checkpoint</th><th>Result</th><th>What changed</th></tr></thead>
+                <tbody>
+                  <tr><td>Recognise the home screen</td><td>Pass</td><td>—</td></tr>
+                  <tr><td>Use bottom navigation</td><td>Pass</td><td>—</td></tr>
+                  <tr><td>Recognise the menu</td><td class="hot">Fail</td><td>Price and description under every item, in a familiar menu layout</td></tr>
+                  <tr><td>Identify the chat</td><td class="hot">Fail</td><td>Flagged to follow a familiar messaging pattern; delivered in the final chat</td></tr>
+                  <tr><td>Identify the leaderboard</td><td>Pass, partly</td><td>Rank numbers added to every row</td></tr>
+                </tbody>
+                <caption>One participant, so directional. The failures were about fidelity, not concept, so iteration 2 added real content before polish.</caption>
+              </table>
+            </div>
+            <figure class="fig">
+              <div class="fig__box fig__box--pad"><div class="phones" style="--n:5">
+                <div><img src="assets/img/coffee/lofi1-home.webp" alt="Iteration 1 home wireframe" loading="lazy"><p>It. 1 · home</p></div>
+                <div><img src="assets/img/coffee/lofi1-chat.webp" alt="Iteration 1 chat wireframe" loading="lazy"><p>It. 1 · chat</p></div>
+                <div><img src="assets/img/coffee/lofi1-leader.webp" alt="Iteration 1 leaderboard wireframe" loading="lazy"><p>It. 1 · leaderboard</p></div>
+                <div><img src="assets/img/coffee/lofi2-home.webp" alt="Iteration 2 home with prices and descriptions" loading="lazy"><p>It. 2 · home</p></div>
+                <div><img src="assets/img/coffee/lofi2-leader.webp" alt="Iteration 2 numbered leaderboard" loading="lazy"><p>It. 2 · leaderboard</p></div>
+              </div></div>
+              <figcaption><b>Wireframes, iterations 1 and 2.</b> The second pass answers the test with real labels, prices and rank numbers.</figcaption>
+            </figure>
+          </section>
+
+          <section class="chapter" id="critique">
+            <p class="chapter__n">05 — Self-critique</p>
+            <h2>Reviewing my own mid-term design.</h2>
+            <div class="prose"><p>After the first high-fidelity version I wrote down what was weak before redesigning, and set the metric the next round should move: <strong>task success rate for ordering a drink.</strong></p></div>
+            <div class="defs">
+              <div><h3>Ordering</h3><p>Add a detailed product view and an add-to-basket step so people can bundle items into one order.</p></div>
+              <div><h3>Chat</h3><p>A cleaner interface with clearer buttons; images and stickers as a later opportunity.</p></div>
+              <div><h3>Leaderboard</h3><p>Use the full width of the screen so rankings scan faster.</p></div>
+            </div>
+            <figure class="fig">
+              <div class="fig__box fig__box--pad"><div class="phones" style="--n:4">
+                <div><img src="assets/img/coffee/mid-home.webp" alt="Mid-term Order Coffee screen" loading="lazy"><p>Mid-term · order</p></div>
+                <div><img src="assets/img/coffee/mid-leader.webp" alt="Mid-term leaderboard with narrow cards" loading="lazy"><p>Mid-term · leaderboard</p></div>
+                <div><img src="assets/img/coffee/final-item.webp" alt="Final product detail with Add to Basket" loading="lazy"><p>Final · product</p></div>
+                <div><img src="assets/img/coffee/final-leader.webp" alt="Final full-width leaderboard" loading="lazy"><p>Final · leaderboard</p></div>
+              </div></div>
+              <figcaption><b>Mid-term vs final.</b> No basket and a narrow leaderboard, then a basket-first order and a full-width ranking.</figcaption>
+            </figure>
+          </section>
+
+          <section class="chapter" id="final">
+            <p class="chapter__n">06 — Final design</p>
+            <h2>An ordering flow built around the basket.</h2>
+            <div class="prose"><p>The final design rebuilds ordering around the basket: product detail with options and quantity, a basket with a running total, then order confirmation. Chat is a clean conversation list; the leaderboard spans the screen, grouped by course track; navigation floats so it never covers the menu.</p></div>
+            <figure class="fig">
+              <div class="fig__box fig__box--pad"><div class="phones" style="--n:5">
+                <div><img src="assets/img/coffee/final-item.webp" alt="Product detail with sugar level, instructions and quantity" loading="lazy"><p>Product</p></div>
+                <div><img src="assets/img/coffee/final-basket.webp" alt="My Basket with Go to Checkout total" loading="lazy"><p>Basket</p></div>
+                <div><img src="assets/img/coffee/final-order.webp" alt="Order details with Place Order" loading="lazy"><p>Order</p></div>
+                <div><img src="assets/img/coffee/final-chat.webp" alt="Messages list" loading="lazy"><p>Chat</p></div>
+                <div><img src="assets/img/coffee/final-leader.webp" alt="Leaderboard grouped into Coding and Design" loading="lazy"><p>Leaderboard</p></div>
+              </div></div>
+            </figure>
+          </section>
+
+          <section class="chapter" id="next">
+            <p class="chapter__n">07 — What's next</p>
+            <h2>Test the metric I set.</h2>
+            <div class="defs">
+              <div><h3>Measure ordering</h3><p>Run the final ordering flow with more participants and record task success and time against the KPI.</p></div>
+              <div><h3>A kinder leaderboard</h3><p>Public ranking can discourage learners near the bottom. Compare opt-in, small cohorts of similar learners and personal-best progress.</p></div>
+              <div><h3>Validate the chat</h3><p>Check whether learners want to talk while ordering, or whether chat belongs closer to their coursework.</p></div>
+            </div>
+          </section>
+
+          <a class="next" href="cerene.html"><small>Back to the first case study</small><span>Cerene →</span></a>
+          <footer class="foot" style="margin-top:0"><span>© 2026 Kofi Wood</span><a href="mailto:kobowood1@gmail.com">kobowood1@gmail.com</a></footer>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
